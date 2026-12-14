@@ -1,0 +1,70 @@
+# ==============================================================================
+# Gitignore untuk EAS Sistem Pengolahan Sinyal (PINN Larik Sensor Gas)
+# ==============================================================================
+
+# --- Dataset mentah UCI & cache (WAJIB di-ignore, ukuran ±600 MB+) ---
+data/uci322/
+data/uci308/
+data/uci270/
+data/cache/
+*.dat
+*.csv.gz
+*.npz
+*.npy
+*.parquet
+*.h5
+*.hdf5
+# Abaikan file teks data besar di folder data/
+data/**/*.txt
+data/**/*.csv
+
+# --- Model checkpoints & log training ---
+*.pt
+*.pth
+*.ckpt
+runs/
+wandb/
+logs/
+
+# --- Python & Virtual Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- LaTeX / Laporan (simpan .tex dan final .pdf, abaikan file bantu) ---
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
+
+# --- Environment variables & rahasia lokal ---
+.env
+.env.local
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
