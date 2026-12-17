@@ -75,7 +75,7 @@ eas-sps-pinn-gas-sensor/
 
 ## 2. Menjalankan Dashboard Desktop GUI (PySide6 + QML)
 
-Tersedia antarmuka desktop interaktif 5-tab (pola yang sama dengan `sps-enose`):
+Tersedia antarmuka desktop interaktif 5-tab:
 
 ```powershell
 # Opsi A: Jalankan aplikasi desktop standalone .exe (tanpa perlu Python/.venv)
