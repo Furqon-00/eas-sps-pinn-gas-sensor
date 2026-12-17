@@ -11,7 +11,7 @@ Aplikasi GUI **EAS SPS — PINN Signal Lab** versi standalone Windows (`EASPinnL
 - **Unduh Release `v1.0.0`:** https://github.com/Furqon-00/eas-sps-pinn-gas-sensor/releases/tag/v1.0.0
 - Ekstrak `EASPinnLab-Windows-x64.zip` lalu klik ganda `EASPinnLab\EASPinnLab.exe`.
 - Di dalam bundel sudah tertanam antarmuka `qml/`, seluruh hasil `results/`, `data/cache/`, dan `data/processed/uci308_clean_5hz.npz`.
-- *Catatan distribusi:* Bundel `.exe` dipublikasikan melalui **GitHub Releases** (bukan commit Git biasa) karena pustaka runtime `torch_cpu.dll` (~295 MB) dan `Qt6WebEngineCore.dll` (~195 MB) melebihi batas keras 100 MB per berkas pada GitHub Git.
+
 
 ---
 
