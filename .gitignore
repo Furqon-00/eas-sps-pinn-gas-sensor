@@ -2,22 +2,15 @@
 # Gitignore untuk EAS Sistem Pengolahan Sinyal (PINN Larik Sensor Gas)
 # ==============================================================================
 
-# --- Dataset mentah UCI & cache (WAJIB di-ignore, ukuran ±600 MB+) ---
+# --- Dataset mentah UCI 322 (>600 MB per berkas, melebihi batas 100 MB GitHub) ---
 data/uci322/
-data/uci308/
-data/uci270/
-data/cache/
-data/processed/
-*.dat
-*.csv.gz
-*.npz
+data/uci322/*.txt
+
+# --- File biner besar/sementara di luar data terolah & cache ---
 *.npy
 *.parquet
 *.h5
 *.hdf5
-# Abaikan file teks data besar di folder data/
-data/**/*.txt
-data/**/*.csv
 
 # --- Model checkpoints & log training ---
 *.pt
@@ -43,6 +36,9 @@ env/
 .mypy_cache/
 .ruff_cache/
 *.egg-info/
+# Bundel executable Windows (EASPinnLab-Windows-x64.zip) dipublikasikan melalui
+# GitHub Releases (v1.0.0) karena torch_cpu.dll (295 MB) & Qt6WebEngineCore.dll (195 MB)
+# melebihi batas 100 MB per berkas di Git.
 dist/
 build/
 

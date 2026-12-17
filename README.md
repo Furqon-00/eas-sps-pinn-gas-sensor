@@ -4,10 +4,21 @@ Proyek lengkap pengolahan 3 dataset larik sensor gas publik UCI (UCI 322, UCI 30
 
 ---
 
+## Unduh Aplikasi Desktop Standalone (`.exe` Windows)
+
+Aplikasi GUI **EAS SPS — PINN Signal Lab** versi standalone Windows (`EASPinnLab-Windows-x64.zip`) tersedia di halaman **GitHub Releases** tanpa perlu menginstal Python atau `.venv`:
+
+- **Unduh Release `v1.0.0`:** https://github.com/Furqon-00/eas-sps-pinn-gas-sensor/releases/tag/v1.0.0
+- Ekstrak `EASPinnLab-Windows-x64.zip` lalu klik ganda `EASPinnLab\EASPinnLab.exe`.
+- Di dalam bundel sudah tertanam antarmuka `qml/`, seluruh hasil `results/`, `data/cache/`, dan `data/processed/uci308_clean_5hz.npz`.
+- *Catatan distribusi:* Bundel `.exe` dipublikasikan melalui **GitHub Releases** (bukan commit Git biasa) karena pustaka runtime `torch_cpu.dll` (~295 MB) dan `Qt6WebEngineCore.dll` (~195 MB) melebihi batas keras 100 MB per berkas pada GitHub Git.
+
+---
+
 ## 1. Struktur Proyek & Dataset Terolah
 
 ```text
-exe/
+eas-sps-pinn-gas-sensor/
 ├── eas_data.py                  # Loader, verifikasi kualitas, interpolasi 100 Hz, & cache 1 Hz/5 Hz/clean
 ├── eas_physics.py               # Model chamber (Pers. 2), MOXArray (Pers. 3 & 5), EMA, DriftDecoder
 ├── eas_pinn.py                  # CLI runner (--part 2 | 3 | 4 | bonus)
@@ -21,13 +32,13 @@ exe/
 ├── pyproject.toml               # Konfigurasi pytest
 │
 ├── data/
-│   ├── uci322/                  # Raw 100 Hz: ethylene_CO.txt, ethylene_methane.txt
-│   ├── uci308/                  # Raw 25 Hz: rawdata.csv.gz, features.csv
-│   ├── uci270/                  # Raw libsvm: batch1.dat .. batch10.dat
-│   ├── cache/                   # Cache biner 1 Hz terdesimasi anti-aliasing (.npz)
+│   ├── uci322/                  # [Dikecualikan di Git: >600 MB/berkas, >100 MB limit GitHub; unduh UCI doi:10.24432/C5WP4C untuk reproduksi Part 1 mentah]
+│   ├── uci308/                  # [Termasuk di Git] Raw 25 Hz: rawdata.csv.gz, features.csv
+│   ├── uci270/                  # [Termasuk di Git] Raw libsvm: batch1.dat .. batch10.dat
+│   ├── cache/                   # [Termasuk di Git] Cache biner 1 Hz terdesimasi anti-aliasing (.npz)
 │   │   ├── uci322_ethylene_CO_1hz.npz
 │   │   └── uci322_ethylene_methane_1hz.npz
-│   └── processed/               # Dataset bersih & rapi siap pakai (.csv & .npz)
+│   └── processed/               # [Termasuk di Git] Dataset bersih & rapi siap pakai (.csv & .npz)
 │       ├── uci322_ethylene_CO_1hz_clean.csv
 │       ├── uci322_ethylene_CO_channel_quality.csv
 │       ├── uci322_ethylene_methane_1hz_clean.csv
