@@ -1,4 +1,4 @@
-"""Satu perintah untuk mereproduksi seluruh hasil Bagian 3 (P2: Masalah Balik & Grid)."""
+"""Satu perintah untuk mereproduksi seluruh hasil Bagian 3 (P2: Masalah Balik)."""
 
 from __future__ import annotations
 

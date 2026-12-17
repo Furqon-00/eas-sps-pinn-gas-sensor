@@ -1,8 +1,65 @@
-"""Implementasi mandiri algoritma DSP (Materi 1–3).
+"""Modul DSP mandiri (Materi 1-3): konvolusi, spektrum DFT/Welch, dan filter digital FIR/IIR."""
 
-Catatan Bab 6:
-Algoritma Materi 1–3 (FIR metode jendela, desimasi, Savitzky-Golay, DFT/Welch,
-Butterworth, filtfilt, korelasi silang) wajib ditulis sendiri atau memakai paket
-`enose_sps` dari Modul SPS Lanjut. SciPy hanya dipakai untuk verifikasi di
-`tests/test_dsp_vs_scipy.py`.
-"""
+from src.dsp.convolution import (
+    convolve_1d,
+    cross_correlation,
+    estimate_lag,
+    finite_difference,
+    odd_extend,
+    savgol_coeffs,
+    savgol_derivative,
+    savgol_filter,
+)
+from src.dsp.filters import (
+    decimate_two_stage,
+    design_butterworth,
+    design_fir_lowpass,
+    fir_decimate_stage,
+    freq_response,
+    lfilter,
+    lfilter_zi,
+    median_filter,
+    zero_phase_filtfilt,
+)
+from src.dsp.spectral import (
+    cumulative_power_freq,
+    dft,
+    dft_spectrum,
+    estimate_breathing_harmonics,
+    fft,
+    hann_window,
+    ifft,
+    power_fraction_below,
+    welch_psd,
+    window,
+)
+
+__all__ = [
+    "convolve_1d",
+    "cross_correlation",
+    "cumulative_power_freq",
+    "decimate_two_stage",
+    "design_butterworth",
+    "design_fir_lowpass",
+    "dft",
+    "dft_spectrum",
+    "estimate_breathing_harmonics",
+    "estimate_lag",
+    "fft",
+    "finite_difference",
+    "fir_decimate_stage",
+    "freq_response",
+    "hann_window",
+    "ifft",
+    "lfilter",
+    "lfilter_zi",
+    "median_filter",
+    "odd_extend",
+    "power_fraction_below",
+    "savgol_coeffs",
+    "savgol_derivative",
+    "savgol_filter",
+    "welch_psd",
+    "window",
+    "zero_phase_filtfilt",
+]

@@ -1,1 +1,1 @@
-"""Kode modular kelompok untuk EAS Sistem Pengolahan Sinyal (PINN Larik Sensor Gas)."""
+"""Paket inti proyek EAS Sistem Pengolahan Sinyal (PINN untuk Larik Sensor Gas)."""

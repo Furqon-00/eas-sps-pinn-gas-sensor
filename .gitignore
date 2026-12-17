@@ -7,6 +7,7 @@ data/uci322/
 data/uci308/
 data/uci270/
 data/cache/
+data/processed/
 *.dat
 *.csv.gz
 *.npz
@@ -20,6 +21,7 @@ data/**/*.csv
 
 # --- Model checkpoints & log training ---
 *.pt
+!results/part2_mox_model.pt
 *.pth
 *.ckpt
 runs/
@@ -37,6 +39,7 @@ venv/
 ENV/
 env/
 .pytest_cache/
+.mplconfig/
 .mypy_cache/
 .ruff_cache/
 *.egg-info/

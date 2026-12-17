@@ -1,4 +1,4 @@
-"""Satu perintah untuk mereproduksi seluruh hasil Bagian 4 (P3: PINN Waktu-Kontinu UCI 308)."""
+"""Satu perintah untuk mereproduksi seluruh hasil Bagian 4 (P3: PINN Waktu-Kontinu)."""
 
 from __future__ import annotations
 
